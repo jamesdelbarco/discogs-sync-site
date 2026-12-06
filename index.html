@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Discogs Sync</title>
+<meta name="description" content="A Chrome extension that keeps private YouTube playlists of your Discogs wantlist and collection, updated every day.">
+<style>
+  :root { --bg:#fff; --ink:#1d1b19; --muted:#6b655e; --line:#e7e3de; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#161514; --ink:#f1ede8; --muted:#a39b92; --line:#2c2a27; } }
+  body { background:var(--bg); color:var(--ink); font:16px/1.6 -apple-system, system-ui, sans-serif; max-width:680px; margin:0 auto; padding:48px 16px; }
+  h1 { display:flex; align-items:center; gap:10px; margin:0 0 8px; font-size:28px; }
+  h1 img { width:32px; height:32px; }
+  .lede { font-size:18px; margin:0 0 28px; }
+  .muted { color:var(--muted); }
+  footer { margin-top:40px; padding-top:16px; border-top:1px solid var(--line); font-size:14px; }
+  a { color:inherit; text-underline-offset:3px; }
+</style>
+</head>
+<body>
+<h1><img src="icon.png" alt="">Discogs Sync</h1>
+<p class="lede">A Chrome extension that keeps private YouTube playlists of your Discogs wantlist and collection, updated every day.</p>
+
+<h2>How it works</h2>
+<ul>
+  <li>Many Discogs release pages list YouTube videos of the record's tracks.</li>
+  <li>Discogs Sync adds those videos to two private playlists in your own YouTube account: “Wantlist · Discogs Sync” and “Collection · Discogs Sync”.</li>
+  <li>Each day it adds videos for records you've added on Discogs and removes those you've removed.</li>
+  <li>It runs entirely in your browser. There is no server, and the developer never receives your data.</li>
+</ul>
+
+<h2>Status</h2>
+<p>In personal use and testing; not yet on the Chrome Web Store.</p>
+
+<footer class="muted">
+  <a href="privacy.html">Privacy policy</a> ·
+  <a href="https://github.com/jamesdelbarco/discogs-sync-site/issues">Report a problem</a> ·
+  Uses YouTube API Services (<a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>)
+</footer>
+</body>
+</html>

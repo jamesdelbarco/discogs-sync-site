@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Discogs Sync · Privacy Policy</title>
+<style>
+  :root { --bg:#fff; --ink:#1d1b19; --muted:#6b655e; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#161514; --ink:#f1ede8; --muted:#a39b92; } }
+  body { background:var(--bg); color:var(--ink); font:16px/1.6 -apple-system, system-ui, sans-serif; max-width:680px; margin:0 auto; padding:32px 16px; }
+  .muted { color:var(--muted); }
+</style>
+</head>
+<body>
+<h1>Discogs Sync: Privacy Policy</h1>
+<p class="muted">Last updated: December 6, 2026</p>
+
+<p>Discogs Sync is a browser extension that copies the YouTube videos listed on your Discogs records into private playlists in your own YouTube account. It has no servers. The developer never receives your data.</p>
+
+<h2>YouTube API Services</h2>
+<p>Discogs Sync uses <strong>YouTube API Services</strong> to create and update private playlists in your YouTube account. By using Discogs Sync you agree to be bound by the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. YouTube is a Google service, so its use is also covered by the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+<h2>What the extension accesses</h2>
+<ul>
+  <li><strong>Discogs:</strong> your public username, and optionally a personal access token you paste in. Used only to read your wantlist, your collection, and release pages from api.discogs.com.</li>
+  <li><strong>YouTube (Google):</strong> the <code>youtube</code> OAuth scope, used only to create private playlists and to add or remove videos in playlists the extension created. It also reads your channel name once, to show which account is connected. It does not read your watch history, subscriptions, or other playlists.</li>
+</ul>
+
+<h2>Where data is stored, and for how long</h2>
+<p>Settings, your Discogs token, sync progress, and a cache of the video links listed on Discogs release pages are kept in your browser's local extension storage. From YouTube, the extension keeps only the IDs and item counts of the playlists it created, so it can keep them in sync; these are refreshed from YouTube on every sync (at least daily while syncing is on) and are deleted when you disconnect or uninstall. The Google access token is kept in session storage and is discarded when the browser closes. Nothing is sent anywhere except to api.discogs.com and Google's YouTube and OAuth endpoints. There is no server, and the developer never receives your data.</p>
+
+<h2>Sharing</h2>
+<p>No data is sold, shared, or sent to the developer or any third party. There is no analytics or tracking.</p>
+
+<h2>Google API Services User Data Policy</h2>
+<p>This extension's use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+<h2>Removing your data</h2>
+<p>Click “Disconnect” on the Setup tab to revoke Google access, or revoke it at any time from the Google security settings page: <a href="https://security.google.com/settings/security/permissions">security.google.com/settings/security/permissions</a>. Uninstalling the extension deletes everything it stored. The playlists stay in your YouTube account until you delete them.</p>
+
+<h2>Contact</h2>
+<p>Open an issue on the project's GitHub repository.</p>
+
+<h2>Contact</h2>
+<p>Questions or problems: <a href="https://github.com/jamesdelbarco/discogs-sync-site/issues">open an issue on GitHub</a>.</p>
+</body>
+</html>
